@@ -1,0 +1,8 @@
+---
+import '../styles/global.css';
+const {lang='es',title='Dixon Martinez | Software Developer',description='Software developer focused on practical tools, automation and documented products.'}=Astro.props;
+---
+<!doctype html><html lang={lang}><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width"/><meta name="description" content={description}/><link rel="canonical" href={Astro.url}/><link rel="icon" href="/images/da-mark.png"/><meta property="og:title" content={title}/><meta property="og:description" content={description}/><meta property="og:type" content="website"/><meta property="og:image" content="https://dixonmartinez.github.io/images/dixon-algo-tools-avatar.png"/><title>{title}</title></head><body>
+<header class="nav"><div class="container navin"><a class="name" href={lang==='es'?'/':'/en/'}>DIXON MARTINEZ</a><nav class="links"><a href="#about">{lang==='es'?'Sobre mí':'About'}</a><a href="#projects">{lang==='es'?'Proyectos':'Projects'}</a><a href="#skills">{lang==='es'?'Tecnologías':'Skills'}</a><a href="#contact">{lang==='es'?'Enlaces':'Links'}</a></nav><div class="lang"><a class={lang==='es'?'on':''} href="/">ES</a><a class={lang==='en'?'on':''} href="/en/">EN</a></div></div></header>
+<main><slot/></main>
+<footer><div class="container foot"><span>© {new Date().getFullYear()} Dixon Martinez</span><span>Build clearly · Document honestly · Test carefully</span></div></footer></body></html>
